@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Superseded by [PhoenixRepo Pro](https://github.com/Fu93/phoenixrepo-pro)** — which adds the interactive web interface, permalinks, responsible-AI panel, and sealed search snapshots on top of this core verification engine.
+
 # PhoenixRepo
 Before anyone spends a weekend reviving an abandoned GitHub repository, PhoenixRepo checks whether that idea already exists in a maintained form and records the check in a hash-chained trace. Solo Open Agent Hackathon 2026 entry, Track 02, "The Agent That Can Explain Why", for the prize Best use of NVIDIA Nemotron.
 The evidence is the committed traces in `data/replays/`, the case audit in `docs/SCORED_RUN_AUDIT.md`, and `scripts/verify_nemotron_evidence.py` (offline checker, added in pull request #57). Check a recorded trace with `scripts/verify_trace.py --require-nemotron`.
